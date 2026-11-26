@@ -69,8 +69,8 @@
                 "id": 729065917,
                 "language": "JavaScript",
                 "license": "MIT",
-                "last_commit": "2026-11-20T23:37:22Z",
-                "open_issues": 21,
+                "last_commit": "2026-11-25T19:48:32Z",
+                "open_issues": 22,
                 "owner": "jebibot",
                 "repo": "cheese-knife",
                 "stars": 24,
@@ -888,7 +888,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-25T04:53:39.361Z",
+    "last_updated": "2026-11-26T04:09:49.705Z",
     "original_repository_info": {
       "archived": false,
       "description": "Chzzk(치지직) 플랫폼 관련 오픈소스 프로젝트 모음",
