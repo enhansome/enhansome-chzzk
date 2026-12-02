@@ -18,7 +18,7 @@
                 "language": "TypeScript",
                 "license": "MIT",
                 "last_commit": "2026-11-18T16:30:38Z",
-                "open_issues": 15,
+                "open_issues": 16,
                 "owner": "kyechan99",
                 "repo": "chzzk-plus",
                 "stars": 62,
@@ -888,7 +888,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T10:55:47.449Z",
+    "last_updated": "2026-12-02T17:27:18.612Z",
     "original_repository_info": {
       "archived": false,
       "description": "Chzzk(치지직) 플랫폼 관련 오픈소스 프로젝트 모음",
